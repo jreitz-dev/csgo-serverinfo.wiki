@@ -9,6 +9,7 @@ Take this
   "max_players": 12,
   "map_title": "Aim No SkiLLz",
   "image_url": "http://steam.cdn.com/imageid/",
-  "spectator_port": 27020
+  "spectator_port": 27020,
+  "uses_password" : true
 }
 ```
